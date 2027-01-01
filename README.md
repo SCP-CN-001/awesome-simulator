@@ -97,6 +97,7 @@ At the same time, we recognize and respect the efforts of developers working on 
     ![GitHub last commit](https://img.shields.io/github/last-commit/rdiankov/openrave?cacheSeconds=86400)
     ![GitHub Tag](https://img.shields.io/github/v/tag/rdiankov/openrave?color=%236e8b74?cacheSeconds=86400)
     ![GitHub Repo stars](https://img.shields.io/github/stars/rdiankov/openrave?style=flat?cacheSeconds=86400)
+- **BotsTest AI Lab**: Free zero-install browser 3D robotics simulator running MuJoCo 4.2.0 WASM, Rapier3D, and Cannon-es across 74 official Menagerie robots and 35 scenes. [[website](https://ai.botstest.com/)]
 
 ## Other driving simulators
 
